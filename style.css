@@ -1,0 +1,12 @@
+@import url("");
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+body{
+    background-color: rgb(83, 25, 25);
+    color: antiquewhite;
+    font-family: "Libre Bodoni", serif;
+}
