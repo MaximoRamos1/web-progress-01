@@ -15,54 +15,22 @@
             <h2 id="gallery-title" class="gallery-title">IS THE BEST OF THE UNIVERSE DAAA</h2>
             <div class="filter-container">
                 <article class="card">
-                    <a class="photo-link" href="images/porsche-911-carrera.jpg" aria-label="Enlarge Porsche 911 Carrera photo">
-                        <img src="images/porsche-911-carrera.jpg" alt="Red Porsche 911 Carrera 4S seen from the front left">
-                    </a>
+                    <img src="images/porsche-911-carrera.jpg" alt="Red Porsche 911 Carrera 4S seen from the front left">
                     <h3>Porsche 911 Carrera 4S</h3>
                     <span>2018 sports car</span>
                 </article>
                 <article class="card">
-                    <a class="photo-link" href="images/porsche-911-turbo.jpg" aria-label="Enlarge Porsche 911 Turbo photo">
-                        <img src="images/porsche-911-turbo.jpg" alt="Side view of a classic red Porsche 911 Turbo">
-                    </a>
+                    <img src="images/porsche-911-turbo.jpg" alt="Side view of a classic red Porsche 911 Turbo">
                     <h3>Porsche 911 Turbo</h3>
                     <span>Classic sports car</span>
                 </article>
                 <article class="card">
-                    <a class="photo-link" href="images/porsche-718-cayman.jpg" aria-label="Enlarge Porsche 718 Cayman photo">
-                        <img src="images/porsche-718-cayman.jpg" alt="Red Porsche 718 Cayman GT4 parked on grass">
-                    </a>
+                    <img src="images/porsche-718-cayman.jpg" alt="Red Porsche 718 Cayman GT4 parked on grass">
                     <h3>Porsche 718 Cayman GT4</h3>
                     <span>2021 sports car</span>
                 </article>
             </div>
         </section>
     </main>
-
-    <dialog class="lightbox" aria-label="Enlarged car photo">
-        <form method="dialog">
-            <button type="submit">Close</button>
-        </form>
-        <div class="lightbox-image"></div>
-    </dialog>
-
-    <script>
-        const lightbox = document.querySelector(".lightbox");
-        const lightboxImage = lightbox.querySelector(".lightbox-image");
-
-        for (const link of document.querySelectorAll(".photo-link")) {
-            link.addEventListener("click", (event) => {
-                event.preventDefault();
-                lightboxImage.replaceChildren(link.querySelector("img").cloneNode());
-                lightbox.showModal();
-            });
-        }
-
-        lightbox.addEventListener("click", (event) => {
-            if (event.target === lightbox) {
-                lightbox.close();
-            }
-        });
-    </script>
 </body>
 </html>

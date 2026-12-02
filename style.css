@@ -42,11 +42,6 @@ img{
     padding-bottom: 12px;
 }
 
-.photo-link {
-    display: block;
-    cursor: zoom-in;
-}
-
 .card img {
     display: block;
     width: 100%;
@@ -58,34 +53,4 @@ img{
 .card span {
     display: block;
     margin: 6px 12px 0;
-}
-
-.lightbox {
-    margin: auto;
-    max-width: min(90vw, 1000px);
-    padding: 12px;
-    border: 0;
-    background-color: #3a1515;
-    color: antiquewhite;
-}
-
-.lightbox::backdrop {
-    background-color: rgb(0 0 0 / 82%);
-}
-
-.lightbox form {
-    text-align: right;
-    margin-bottom: 8px;
-}
-
-.lightbox button {
-    padding: 6px 12px;
-    font: inherit;
-    cursor: pointer;
-}
-
-.lightbox-image img {
-    display: block;
-    max-height: 78vh;
-    object-fit: contain;
 }
