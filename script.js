@@ -19,3 +19,12 @@ const images = [
 ];
 
 console.log("the script is running");
+
+document.querySelector(".filter-container").innerHTML = `
+    <article>
+        <h2>
+        hello world
+        </h2>
+    </article>
+
+`
