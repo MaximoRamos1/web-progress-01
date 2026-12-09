@@ -19,6 +19,9 @@ img{
     text-align: center;
     padding: 20px 0;
 }
+.home-header h1{
+    color: rgb(227, 255, 43);
+}
 
 .gallery-title {
     text-align: center;
@@ -34,8 +37,8 @@ img{
 }
 
 .card {
-    width: 100%;
-    max-width: 320px;
+    width: 200%;
+    max-width: 420px;
     background-color: #693939;
     overflow: hidden;
     position: relative;
@@ -46,6 +49,7 @@ img{
     width: 100%;
     object-fit: cover;
     transition: all 450ms ease-in-out;
+    aspect-ratio: 16 / 9;
    
 }
 
