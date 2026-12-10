@@ -6,7 +6,7 @@
 }
 
 body{
-    background-color: rgb(83, 25, 25);
+    background-color: rgb(0, 36, 81);
     color: antiquewhite;
     font-family: "Libre Bodoni", serif;
 }
@@ -72,3 +72,10 @@ img{
 .card:hover {
     color:yellow
 }
+.class p{
+    text-align: center;
+    padding: 20px 0;
+    color: blanchedalmond;
+
+}
+
